@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APLORIX - Mobile app security testing and digital forensics for Android and iOS</title>
+  <meta name="description" content="APLORIX is a desktop toolkit for mobile app security testing and mobile device forensics. Find the passwords, tokens and keys Android and iOS apps leak, and investigate phones with hashed evidence, red flags, a timeline and a report with chain of custody. Free 14-day trial for Windows and Linux.">
+  <meta name="keywords" content="mobile app security testing, mobile forensics, digital forensics tool, Android forensics, iPhone forensics, iOS backup analysis, stalkerware detection, Android security testing, iOS security testing, pentest tool, logcat analyzer, OWASP Mobile Top 10, MASVS, APK analysis">
+  <link rel="canonical" href="https://shiftnomous.github.io/aplorix-releases/">
+  <meta name="google-site-verification" content="12xYd0r5qy-VEWLFKdum0y5-_y0i7pXXXM7B-tZbJAk">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="APLORIX">
+  <meta property="og:title" content="APLORIX - Mobile app security testing and digital forensics">
+  <meta property="og:description" content="Test mobile apps for leaked secrets, and investigate Android and iOS devices with hashed evidence, red flags and a court-ready report. Free 14-day trial for Windows and Linux.">
+  <meta property="og:url" content="https://shiftnomous.github.io/aplorix-releases/">
+  <meta property="og:image" content="https://shiftnomous.github.io/aplorix-releases/img/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "APLORIX",
+    "applicationCategory": "SecurityApplication",
+    "applicationSubCategory": "Mobile application security testing and mobile device forensics",
+    "operatingSystem": "Windows 10, Windows 11, Linux",
+    "description": "Desktop toolkit for mobile app security assessments and mobile device forensics: live Android and iOS log capture, app storage, memory and package analysis, and forensic acquisition with SHA-256 hashing, red flags, a timeline and reports with chain of custody.",
+    "url": "https://shiftnomous.github.io/aplorix-releases/",
+    "image": "https://shiftnomous.github.io/aplorix-releases/img/icon-512.png",
+    "screenshot": "https://shiftnomous.github.io/aplorix-releases/img/dashboard.jpg",
+    "downloadUrl": "https://github.com/shiftnomous/aplorix-releases/releases/latest",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "14-day free trial" },
+    "author": { "@id": "https://shiftnomous.github.io/aplorix-releases/#publisher" },
+    "publisher": { "@id": "https://shiftnomous.github.io/aplorix-releases/#publisher" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://shiftnomous.github.io/aplorix-releases/#publisher",
+    "name": "shiftnomous",
+    "url": "https://shiftnomous.github.io/aplorix-releases/",
+    "logo": "https://shiftnomous.github.io/aplorix-releases/img/icon-512.png",
+    "sameAs": ["https://github.com/shiftnomous"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "What is APLORIX?", "acceptedAnswer": { "@type": "Answer", "text": "APLORIX is a desktop application for Windows and Linux for mobile app security testing and mobile device forensics on Android and iOS. Security testers use it to find the passwords, tokens, keys and personal data an app leaks into its logs, storage and memory, and to check app packages (.apk, .ipa) for hardcoded secrets and risky configuration. Investigators use it to collect evidence from an Android phone or iPhone over USB, with SHA-256 hashing, red flags, a timeline and a PDF report with chain of custody. APLORIX is made by shiftnomous." } },
+      { "@type": "Question", "name": "Who is APLORIX for?", "acceptedAnswer": { "@type": "Answer", "text": "Mobile penetration testers, app developers and security teams who check their own Android and iOS apps for data leaks, and digital forensic examiners and incident responders who investigate phones after fraud, account takeover or suspected spyware." } },
+      { "@type": "Question", "name": "Who makes APLORIX?", "acceptedAnswer": { "@type": "Answer", "text": "APLORIX is made by shiftnomous. This website, shiftnomous.github.io/aplorix-releases, is its official home, and every release is published at github.com/shiftnomous/aplorix-releases." } },
+      { "@type": "Question", "name": "Is APLORIX free?", "acceptedAnswer": { "@type": "Answer", "text": "APLORIX has a free 14-day trial and needs no credit card. After the trial, you request a monthly or annual plan from Settings, Account inside the app." } },
+      { "@type": "Question", "name": "How is APLORIX different from MobSF, Frida or commercial forensic suites?", "acceptedAnswer": { "@type": "Answer", "text": "MobSF focuses on analysing app packages, and Frida is a toolkit for instrumenting running apps with your own scripts. Commercial forensic suites are built for labs that examine many kinds of devices. APLORIX puts both jobs in one guided desktop app: the data-leak side of mobile app testing (live logs, app storage, memory and package analysis, re-tests and reports) and phone forensics (acquisition, hashing, red flags, a timeline and a report). No scripting is needed, and it works alongside tools such as adb, JADX and Ghidra." } },
+      { "@type": "Question", "name": "What happens when the free trial ends?", "acceptedAnswer": { "@type": "Answer", "text": "The trial lasts 14 days from your first sign-in. To keep using APLORIX, request a monthly or annual plan from Settings, Account inside the app. Your projects stay on your computer either way." } },
+      { "@type": "Question", "name": "Does APLORIX need an internet connection?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. APLORIX checks your licence online while it is in use, so it needs an internet connection. Your captures and projects are still saved on your own computer." } },
+      { "@type": "Question", "name": "Do I need a rooted or jailbroken phone?", "acceptedAnswer": { "@type": "Answer", "text": "No for live logs, app package analysis, external storage, most of the device toolkit and standard forensic acquisition. Copying an app's internal storage needs a rooted Android device or a debuggable build (or a jailbroken iPhone), and memory scanning needs a rooted Android device. In a forensic case, a rooted or jailbroken device gives more evidence." } },
+      { "@type": "Question", "name": "Does APLORIX change the phone during a forensic acquisition?", "acceptedAnswer": { "@type": "Answer", "text": "No. APLORIX installs nothing and changes no settings. It reads what the device allows over USB, compares the device clock with your computer first, and hashes every file as it is written. It never roots or jailbreaks a device: the Extended profile is only for devices that arrive that way." } },
+      { "@type": "Question", "name": "Can APLORIX read an encrypted iPhone backup?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with the owner's backup password. The password is kept in memory for that session only and is never saved or written to the logs. The backup in the evidence folder is never changed: decrypted copies go to a temporary folder." } },
+      { "@type": "Question", "name": "Is there a macOS version?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. APLORIX currently runs on Windows 10 / 11 and 64-bit Linux." } }
+    ]
+  }
+  </script>
+
+  <script>
+    // theme before first paint: saved choice, else the system setting
+    (function () { try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {} })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav-in">
+      <a class="brand" href="#top" aria-label="APLORIX home">
+        <img src="img/icon-192.png" alt="" width="36" height="36">
+        <span>APLORIX</span>
+      </a>
+      <nav class="links" aria-label="Main">
+        <a href="#workspaces">Workspaces</a>
+        <a href="#features">App security</a>
+        <a href="#forensics">Forensics</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-act">
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch between light and dark theme" title="Light / dark">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="btn primary sm" href="#download">Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- hero -->
+    <section class="hero">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <p class="eyebrow"><span class="dot"></span>New: digital forensics for Android and iPhone</p>
+        <h1>Test mobile apps. <span class="grad">Investigate</span> mobile devices.</h1>
+        <p class="lead">APLORIX is one desktop toolkit for two jobs. Find the passwords, tokens and keys an Android or iOS app leaks into its logs, storage and memory. Or examine a phone in a forensic case: hashed evidence, red flags, a timeline and a report with chain of custody.</p>
+        <div class="cta">
+          <a class="btn primary lg" href="#download" id="heroDl">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+            <span>Start the free 14-day trial</span>
+          </a>
+          <a class="btn ghost lg" href="#workspaces">See what it does</a>
+        </div>
+        <p class="meta">Windows 10 / 11 and Linux &middot; No credit card &middot; <span id="heroVer">Free trial with your Google or email account</span></p>
+      </div>
+      <div class="wrap">
+        <figure class="shot hero-shot">
+          <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>APLORIX - Dashboard</span></div>
+          <img src="img/dashboard.jpg" width="1787" height="974" alt="APLORIX dashboard: a high-risk banner says 8 lines leak high-severity data, with throughput, findings by severity, crashes and a live log activity chart">
+        </figure>
+      </div>
+    </section>
+
+    <!-- proof strip -->
+    <section class="strip" aria-label="Standards">
+      <div class="wrap strip-in">
+        <span>Mapped to</span>
+        <b>OWASP Mobile Top 10 (2024)</b>
+        <b>OWASP MASVS</b>
+        <b>CWE</b>
+        <span class="sep" aria-hidden="true"></span>
+        <span>Works with</span>
+        <b>adb</b>
+        <b>libimobiledevice</b>
+        <b>pymobiledevice3</b>
+        <b>JADX</b>
+        <b>Ghidra</b>
+        <span class="sep" aria-hidden="true"></span>
+        <span>Evidence</span>
+        <b>SHA-256 chain of custody</b>
+        <b>STIX 2 indicators</b>
+      </div>
+    </section>
+
+    <!-- two workspaces -->
+    <section class="section" id="workspaces">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">Two workspaces, one tool</p>
+          <h2>Pick what you are doing. APLORIX sets up the rest.</h2>
+          <p>Everything happens inside a project. Choose a security assessment to test an app, or a forensic case to investigate a device, and you get a workspace built for that job.</p>
+        </header>
+        <div class="ws-grid">
+          <a class="ws-card sec" href="#features">
+            <div class="ws-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Security assessment</h3>
+            <p>For mobile pentesters and app teams: find what an app leaks and prove it in the report.</p>
+            <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>Live logs, findings, app data and memory</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>App package analysis, code map and build compare</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>OWASP Mobile Top 10, MASVS and CWE references</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>Re-test a fix and check that logout clears secrets</span></li></ul>
+            <span class="ws-go">App security features <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="ws-card fz" href="#forensics">
+            <div class="ws-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
+            <h3>Forensic case</h3>
+            <p>For investigators and incident responders: examine a phone after fraud, account takeover or suspected spyware.</p>
+            <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>Android and iPhone acquisition, rooted and jailbroken too</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>SHA-256 hashing, read-only evidence and an audit log</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>Red flags, a timeline, messages, calls and browsing</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>A PDF report and a hashed case export for hand-over</span></li></ul>
+            <span class="ws-go">Forensics features <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- app security features -->
+    <section class="section alt" id="features">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">App security</p>
+          <h2>One tool for the whole data-leak assessment</h2>
+          <p>From the first log line to the signed-off report: capture, find, prove and re-test, without juggling a dozen scripts.</p>
+        </header>
+        <div class="grid">
+          <article class="card">
+            <div class="ic c1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg></div>
+            <h3>Live log capture</h3>
+            <p>Stream logcat or the iOS syslog for one app. APLORIX follows every process of the package across restarts, and pauses and resumes on its own if the phone disconnects.</p>
+          </article>
+          <article class="card">
+            <div class="ic c2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Sensitive data detection</h3>
+            <p>Passwords, PINs, session tokens, JWTs, API and cloud keys, private keys, card numbers and personal data. Base64, hex, URL and gzip values are decoded and checked again.</p>
+          </article>
+          <article class="card">
+            <div class="ic c3"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
+            <h3>App data and memory</h3>
+            <p>Copy the app's internal and external storage, browse SharedPreferences, plists and SQLite tables, and scan the running app's memory on a rooted device.</p>
+          </article>
+          <article class="card">
+            <div class="ic c4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div>
+            <h3>App package analysis</h3>
+            <p>Check an .apk, .apks, .xapk or .ipa for hardcoded secrets, risky configuration, binary protections, code obfuscation and third-party libraries with known issues.</p>
+          </article>
+          <article class="card">
+            <div class="ic c7"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></div>
+            <h3>Code map and build compare</h3>
+            <p>Search the whole app like JADX, click through from one method to another, read native libraries as C with Ghidra, and compare two builds to see exactly what changed.</p>
+          </article>
+          <article class="card">
+            <div class="ic c5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
+            <h3>Findings and reports</h3>
+            <p>Every value once, wherever it was found: logs, storage or memory. Triage each one and export an HTML assessment report, with a masked version for sharing outside the team.</p>
+          </article>
+          <article class="card">
+            <div class="ic c6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg></div>
+            <h3>Re-test and logout checks</h3>
+            <p>When a fix ships, see which values are Fixed, Still present or New. Compare snapshots before and after logout to prove sessions and secrets are really cleared.</p>
+          </article>
+          <article class="card">
+            <div class="ic c8"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+            <h3>Device toolkit, shell and mirror</h3>
+            <p>A full device shell console, app install and pull, exported components, deep links, proxy, screenshots, and screen mirroring with control, all from your desktop.</p>
+          </article>
+        </div>
+        <div class="shots" data-group="sec" id="screens">
+          <div class="tabs" role="tablist" aria-label="App security screenshots">
+            <button role="tab" aria-selected="true" data-shot="logs">Live logs</button>
+            <button role="tab" aria-selected="false" data-shot="findings">Findings</button>
+            <button role="tab" aria-selected="false" data-shot="dashboard">Dashboard</button>
+          </div>
+          <figure class="shot" role="tabpanel">
+            <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span data-shot-title>APLORIX - Live logs</span></div>
+            <img data-shot-img src="img/logs.jpg" width="1787" height="974" loading="lazy" alt="Live logs filtered to lines with findings: leaked passwords, tokens, card numbers and keys are underlined in red, and the line details panel shows a JSON Web Token">
+          </figure>
+          <p class="shot-cap" data-shot-cap>Sensitive values are underlined as the lines arrive. Pick a line to see what was found and why.</p>
+        </div>
+        <div class="extra">
+          <div class="extra-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div>
+          <p><b>Works with your AI assistant.</b> Turn on AI access and Claude or another MCP app can read the workspace you allow: findings, logs and app data, to help triage and write up.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- forensics -->
+    <section class="section" id="forensics">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker fz">Digital forensics</p>
+          <h2>Examine a phone the way a forensic lab would</h2>
+          <p>A guided case from intake to report. Nothing is installed on the device, every file is hashed as it is collected, and every step you take is recorded.</p>
+        </header>
+        <div class="grid">
+          <article class="card">
+            <div class="ic c1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
+            <h3>Guided case intake</h3>
+            <p>A case wizard records the examiner, the incident type and window, the legal basis and the authorized scope, intake photos and how the device was isolated.</p>
+          </article>
+          <article class="card">
+            <div class="ic c7"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v14M9 5l3-3 3 3M8 11h-2v3a4 4 0 0 0 4 4h4a4 4 0 0 0 4-4v-3h-2"/><circle cx="12" cy="20" r="2"/></svg></div>
+            <h3>Android and iPhone acquisition</h3>
+            <p>Quick, Standard and Extended profiles over USB, in the order a lab would collect: volatile data first. Leave out any artifact the authorization does not cover.</p>
+          </article>
+          <article class="card">
+            <div class="ic c3"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>Evidence you can defend</h3>
+            <p>Every file is hashed with SHA-256 and made read-only as it is written, sealed with a SHA256SUMS manifest, and every examiner action goes into a hash-chained audit log.</p>
+          </article>
+          <article class="card">
+            <div class="ic c2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg></div>
+            <h3>Red flags</h3>
+            <p>Sideloaded and enterprise-signed apps, spyware-like access, device management profiles, user certificates, proxies, hidden apps, big uploads and STIX 2 indicator matches.</p>
+          </article>
+          <article class="card">
+            <div class="ic c6"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h3>One timeline</h3>
+            <p>Installs, app use, permission use, unlocks, screen events, crashes and data use on one zoomable timeline, focused on the incident window.</p>
+          </article>
+          <article class="card">
+            <div class="ic c4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 6.5A2.5 2.5 0 0 1 7 4h10a2.5 2.5 0 0 1 2.5 2.5v7A2.5 2.5 0 0 1 17 16h-6.5L6 19.5V16a1.5 1.5 0 0 1-1.5-1.5z"/><path d="M8.5 9h7M8.5 12h4.5"/></svg></div>
+            <h3>Messages, calls and browsing</h3>
+            <p>SMS, iMessage, calls, contacts and Safari or Chrome history, within the authorized scope, including encrypted iPhone backups unlocked with the owner's password.</p>
+          </article>
+          <article class="card">
+            <div class="ic c5"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l8.5-8.5M16 7l2.5 2.5M14 9l2 2"/></svg></div>
+            <h3>Rooted and jailbroken devices</h3>
+            <p>When a device arrives rooted or jailbroken, APLORIX reads further: app sandboxes, system databases, app usage, privacy permissions and native crash dumps.</p>
+          </article>
+          <article class="card">
+            <div class="ic c8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div>
+            <h3>Report and case export</h3>
+            <p>Bookmark what matters, write your conclusion and save a PDF report with the hash manifest, or export the whole case as one hashed zip for hand-over.</p>
+          </article>
+        </div>
+        <div class="shots" data-group="fz">
+          <div class="tabs fz" role="tablist" aria-label="Forensics screenshots">
+            <button role="tab" aria-selected="true" data-shot="fz-case">Case</button>
+            <button role="tab" aria-selected="false" data-shot="fz-flags">Red flags</button>
+            <button role="tab" aria-selected="false" data-shot="fz-timeline">Timeline</button>
+            <button role="tab" aria-selected="false" data-shot="fz-apps">Apps</button>
+            <button role="tab" aria-selected="false" data-shot="fz-comms">Messages</button>
+            <button role="tab" aria-selected="false" data-shot="fz-evidence">Evidence</button>
+            <button role="tab" aria-selected="false" data-shot="fz-report">Report</button>
+          </div>
+          <figure class="shot" role="tabpanel">
+            <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span data-shot-title>APLORIX - Case overview</span></div>
+            <img data-shot-img src="img/fz-case.jpg" width="1787" height="974" loading="lazy" alt="Forensic case overview: an unauthorized transfer case for a jailbroken iPhone 13, with acquisitions, hashed evidence files, red flags and the case details">
+          </figure>
+          <p class="shot-cap" data-shot-cap>The case, the device and its state, evidence integrity and what to do next, always in view.</p>
+        </div>
+        <p class="demo-note">Screenshots show a made-up case built from invented demo data.</p>
+      </div>
+    </section>
+
+    <!-- guided tour -->
+    <section class="section alt" id="tour">
+      <div class="wrap split">
+        <div class="split-text">
+          <p class="kicker">Easy to start</p>
+          <h2>New to it? A guided tour shows you around.</h2>
+          <p>The first time you open APLORIX, and the first time you open a project or a case, a short tour points at each part of the screen and explains what it does. Take it again any time with the Tour button.</p>
+          <ul class="ticks"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>A setup assistant checks adb and the iPhone tools on first launch</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>Everything APLORIX needs ships inside the installer</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>Light and dark themes</span></li></ul>
+        </div>
+        <figure class="shot">
+          <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>APLORIX - Guided tour</span></div>
+          <img src="img/tour.jpg" width="1787" height="974" loading="lazy" alt="The guided tour highlights the Start capture button and explains what it does, step 5 of 15">
+        </figure>
+      </div>
+    </section>
+
+    <!-- how it works -->
+    <section class="section" id="how">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">How it works</p>
+          <h2>Up and running in minutes</h2>
+        </header>
+        <ol class="steps">
+          <li>
+            <span class="num">1</span>
+            <h3>Download and install</h3>
+            <p>Run the Windows installer, or install the Linux package. Everything APLORIX needs ships inside it, and a setup assistant checks the rest on first launch.</p>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <h3>Sign in to start your trial</h3>
+            <p>Sign in with Google or an email account. Your 14-day free trial starts straight away, on this computer.</p>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <h3>Create a project and connect a phone</h3>
+            <p>Choose a security assessment or a forensic case. Plug in an Android phone with USB debugging, or an iPhone, and start capturing or acquiring.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- download -->
+    <section class="section alt" id="download">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">Download</p>
+          <h2>Try APLORIX free for 14 days</h2>
+          <p id="dlStatus">Checking for the latest release&hellip;</p>
+        </header>
+
+        <div class="dl-grid">
+          <article class="dl-card" data-os="windows">
+            <div class="dl-head">
+              <svg class="os" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM11.5 4.3L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+              <div><h3>Windows</h3><p>Windows 10 / 11, 64-bit</p></div>
+              <span class="rec" hidden>Recommended for you</span>
+            </div>
+            <a class="btn primary dl-btn" data-asset="exe" href="https://github.com/shiftnomous/aplorix-releases/releases/latest/download/APLORIX-Setup.exe">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+              <span>Download installer</span>
+            </a>
+            <p class="dl-file" data-file="exe">.exe installer</p>
+          </article>
+
+          <article class="dl-card" data-os="linux">
+            <div class="dl-head">
+              <svg class="os" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M6.5 9.5l3 2.5-3 2.5M12 15h5"/></svg>
+              <div><h3>Linux</h3><p>64-bit (x86_64)</p></div>
+              <span class="rec" hidden>Recommended for you</span>
+            </div>
+            <div class="dl-linux">
+              <a class="btn ghost" data-asset="deb" href="https://github.com/shiftnomous/aplorix-releases/releases/latest/download/APLORIX-amd64.deb"><b>.deb</b><small>Debian, Ubuntu, Mint, Kali</small></a>
+              <a class="btn ghost" data-asset="rpm" href="https://github.com/shiftnomous/aplorix-releases/releases/latest/download/APLORIX-x86_64.rpm"><b>.rpm</b><small>Fedora, RHEL, openSUSE</small></a>
+              <a class="btn ghost" data-asset="appimage" href="https://github.com/shiftnomous/aplorix-releases/releases/latest/download/APLORIX-x86_64.AppImage"><b>AppImage</b><small>Any other distribution</small></a>
+            </div>
+          </article>
+        </div>
+
+        <p class="dl-note" id="macNote" hidden>APLORIX runs on Windows and Linux. A macOS version is not available yet.</p>
+        <p class="dl-more">
+          <a href="https://github.com/shiftnomous/aplorix-releases/releases" rel="noopener">All releases and release notes</a>
+          <span aria-hidden="true">&middot;</span>
+          APLORIX keeps itself up to date after you install it.
+        </p>
+      </div>
+    </section>
+
+    <!-- faq -->
+    <section class="section" id="faq">
+      <div class="wrap narrow">
+        <header class="sec-head">
+          <p class="kicker">FAQ</p>
+          <h2>Questions</h2>
+        </header>
+        <details>
+          <summary>What is APLORIX?</summary>
+          <p>APLORIX is a desktop application for Windows and Linux for mobile app security testing and mobile device forensics on Android and iOS. Security testers use it to find the passwords, tokens, keys and personal data an app leaks into its logs, storage and memory, and to check app packages (.apk, .ipa) for hardcoded secrets and risky configuration. Investigators use it to collect evidence from an Android phone or iPhone over USB, with SHA-256 hashing, red flags, a timeline and a PDF report with chain of custody. APLORIX is made by shiftnomous.</p>
+        </details>
+        <details>
+          <summary>Who is APLORIX for?</summary>
+          <p>Mobile penetration testers, app developers and security teams who check their own Android and iOS apps for data leaks, and digital forensic examiners and incident responders who investigate phones after fraud, account takeover or suspected spyware.</p>
+        </details>
+        <details>
+          <summary>Who makes APLORIX?</summary>
+          <p>APLORIX is made by <a href="https://github.com/shiftnomous" rel="noopener">shiftnomous</a>. This website is its official home, and every release is published on <a href="https://github.com/shiftnomous/aplorix-releases/releases" rel="noopener">GitHub</a>.</p>
+        </details>
+        <details>
+          <summary>Is APLORIX free?</summary>
+          <p>APLORIX has a free 14-day trial and needs no credit card. After the trial, you request a monthly or annual plan from <b>Settings &rarr; Account</b> inside the app.</p>
+        </details>
+        <details>
+          <summary>How is APLORIX different from MobSF, Frida or commercial forensic suites?</summary>
+          <p>MobSF focuses on analysing app packages, and Frida is a toolkit for instrumenting running apps with your own scripts. Commercial forensic suites are built for labs that examine many kinds of devices. APLORIX puts both jobs in one guided desktop app: the data-leak side of mobile app testing (live logs, app storage, memory and package analysis, re-tests and reports) and phone forensics (acquisition, hashing, red flags, a timeline and a report). No scripting is needed, and it works alongside tools such as adb, JADX and Ghidra.</p>
+        </details>
+        <details>
+          <summary>What happens when the free trial ends?</summary>
+          <p>The trial lasts 14 days from your first sign-in. To keep using APLORIX, request a monthly or annual plan from <b>Settings &rarr; Account</b> inside the app. Your projects stay on your computer either way.</p>
+        </details>
+        <details>
+          <summary>Does APLORIX need an internet connection?</summary>
+          <p>Yes. APLORIX checks your licence online while it is in use, so it needs an internet connection. Your captures and projects are still saved on your own computer.</p>
+        </details>
+        <details>
+          <summary>Do I need a rooted or jailbroken phone?</summary>
+          <p>No for live logs, app package analysis, external storage, most of the device toolkit and standard forensic acquisition. Copying an app's internal storage needs a rooted Android device or a debuggable build (or a jailbroken iPhone), and memory scanning needs a rooted Android device. In a forensic case, a rooted or jailbroken device gives more evidence.</p>
+        </details>
+        <details>
+          <summary>Does APLORIX change the phone during a forensic acquisition?</summary>
+          <p>No. APLORIX installs nothing and changes no settings. It reads what the device allows over USB, compares the device clock with your computer first, and hashes every file as it is written. It never roots or jailbreaks a device: the Extended profile is only for devices that arrive that way.</p>
+        </details>
+        <details>
+          <summary>Can APLORIX read an encrypted iPhone backup?</summary>
+          <p>Yes, with the owner's backup password. The password is kept in memory for that session only and is never saved or written to the logs. The backup in the evidence folder is never changed: decrypted copies go to a temporary folder.</p>
+        </details>
+        <details>
+          <summary>Windows says "Windows protected your PC". Is that expected?</summary>
+          <p>Windows SmartScreen shows this for new installers it has not seen many times yet. Download APLORIX only from this page or its GitHub releases, then choose <b>More info &rarr; Run anyway</b>.</p>
+        </details>
+        <details>
+          <summary>What does APLORIX send to its servers?</summary>
+          <p>Your account and licence details, and which app packages you analyse, capture or compare (the app's name, id, version and platform), for licensing and usage. Your logs, findings, app data, memory scans, forensic evidence and projects are not uploaded. See the <a href="privacy.html">privacy notice</a> for the full list.</p>
+        </details>
+        <details>
+          <summary>Is there a macOS version?</summary>
+          <p>Not yet. APLORIX currently runs on Windows 10 / 11 and 64-bit Linux.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- final cta -->
+    <section class="final">
+      <div class="wrap final-in">
+        <img src="img/icon-192.png" alt="" width="72" height="72" loading="lazy">
+        <h2>Start your next assessment or investigation</h2>
+        <p>14 days free. No credit card.</p>
+        <a class="btn primary lg" href="#download">Download APLORIX</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div class="brand small"><img src="img/favicon-32.png" alt="" width="20" height="20"><span>APLORIX</span></div>
+      <nav aria-label="Footer">
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/shiftnomous/aplorix-releases/releases" rel="noopener">Releases</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <p>&copy; <span id="year">2026</span> APLORIX by <a href="https://github.com/shiftnomous" rel="noopener">shiftnomous</a>. For authorised security testing and lawful investigations only.</p>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>

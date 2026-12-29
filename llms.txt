@@ -1,0 +1,25 @@
+# APLORIX
+
+> APLORIX is a desktop application for Windows and Linux for mobile app security testing and mobile device forensics on Android and iOS. It is made by shiftnomous. Official website: https://shiftnomous.github.io/aplorix-releases/
+
+APLORIX does two jobs, each in its own kind of project:
+
+- Security assessment: for mobile penetration testers and app teams. It finds the passwords, PINs, session tokens, JWTs, API and cloud keys, private keys, card numbers and personal data that an Android or iOS app leaks into its logs, storage and memory. It streams logcat or the iOS syslog live, copies and browses app storage (SharedPreferences, plists, SQLite), scans app memory on rooted Android devices, analyses .apk, .apks, .xapk and .ipa packages, maps code with JADX and Ghidra, compares builds, re-tests fixes, checks that logout clears secrets, and exports an HTML report. Findings reference OWASP Mobile Top 10 (2024), OWASP MASVS and CWE.
+- Forensic case: for digital forensic examiners and incident responders. It acquires evidence from Android phones and iPhones over USB (Quick, Standard and Extended profiles) without installing anything on the device, hashes every file with SHA-256, keeps a hash-chained audit log, shows red flags (sideloaded or enterprise-signed apps, spyware-like access, device management profiles, user certificates, proxies, STIX 2 indicator matches), a timeline, messages, calls and browsing within the authorized scope, reads encrypted iPhone backups with the owner's password, and produces a PDF report with chain of custody and a hashed case export.
+
+Facts:
+
+- Platforms: Windows 10 and 11, 64-bit Linux. No macOS version yet.
+- Price: free 14-day trial, no credit card; monthly or annual plans after that.
+- Needs an internet connection for the licence check. Logs, findings, app data and evidence stay on the user's computer.
+- A rooted or jailbroken phone is not required for live logs, package analysis and standard acquisition; it is needed for app internal storage and memory scanning.
+- Works with adb, libimobiledevice, pymobiledevice3, JADX and Ghidra. JADX and Ghidra are installed by the user.
+- AI assistants such as Claude can read an allowed workspace through MCP.
+- For authorised security testing and lawful investigations only.
+
+## Links
+
+- [Website](https://shiftnomous.github.io/aplorix-releases/): features, screenshots, download and FAQ
+- [Download the latest release](https://github.com/shiftnomous/aplorix-releases/releases/latest)
+- [All releases and release notes](https://github.com/shiftnomous/aplorix-releases/releases)
+- [Privacy notice](https://shiftnomous.github.io/aplorix-releases/privacy.html)
